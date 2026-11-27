@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1795787534 source:d:\c++\task7\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+	<vector>
+	<algorithm>
+
